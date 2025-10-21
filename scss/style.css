@@ -1,0 +1,29 @@
+header {
+  background-color: aqua;
+  text-align: center;
+  padding: 50px;
+}
+
+main {
+  background-color: rgba(0, 149, 255, 0.8);
+  text-align: center;
+  padding: 150px;
+}
+main p {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgba(53, 18, 52, 0.8);
+  margin-left: 50px;
+  border: solid;
+}
+
+footer {
+  background-color: rgba(198, 30, 30, 0);
+  text-align: center;
+  padding: auto;
+}
+
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}/*# sourceMappingURL=style.css.map */

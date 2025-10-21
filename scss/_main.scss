@@ -1,0 +1,18 @@
+main {
+    background-color: $backgroundColor;
+    text-align: center;
+    padding: 150px;
+
+
+
+    p {
+        display: flex;
+        flex-wrap: wrap;
+        background-color: $divBackgroundColor;
+        margin-left: 50px;
+        border: solid;
+
+
+    }
+
+}

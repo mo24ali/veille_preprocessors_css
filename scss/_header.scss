@@ -1,0 +1,9 @@
+$backgroundCOlor : aqua;
+$position : center;
+$spacing : 50px;
+
+header{
+    background-color: $backgroundCOlor;
+    text-align: $position;
+    padding: $spacing;
+}
