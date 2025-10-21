@@ -1,5 +1,15 @@
-footer{
-    background-color: $footerBackgroundCOlor;
-    text-align: center;
-    padding: auto;
+@use 'variables';
+
+footer {
+  background-color: variables.$footerBackgroundColor;
+  text-align: center;
+  padding: 50px;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: variables.$divBackgroundColor;
+    margin-left: 50px;
+    border: solid;
+  }
 }

@@ -10,9 +10,10 @@ main {
   padding: 150px;
 }
 main p {
+  border-radius: 30px;
   display: flex;
   flex-wrap: wrap;
-  background-color: rgba(53, 18, 52, 0.8);
+  background-color: rgba(167, 102, 165, 0.8);
   margin-left: 50px;
   border: solid;
 }
@@ -20,7 +21,14 @@ main p {
 footer {
   background-color: rgba(198, 30, 30, 0);
   text-align: center;
-  padding: auto;
+  padding: 50px;
+}
+footer p {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgba(167, 102, 165, 0.8);
+  margin-left: 50px;
+  border: solid;
 }
 
 body {

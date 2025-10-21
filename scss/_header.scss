@@ -1,9 +1,7 @@
-$backgroundCOlor : aqua;
-$position : center;
-$spacing : 50px;
+@use 'variables';
 
-header{
-    background-color: $backgroundCOlor;
-    text-align: $position;
-    padding: $spacing;
+header {
+  background-color: variables.$backgroundColorHeader;
+  text-align: variables.$position;
+  padding: variables.$spacing;
 }
