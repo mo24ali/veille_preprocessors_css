@@ -1,3 +1,26 @@
 @mixin rounded($r) {
   border-radius: $r;
 }
+
+
+@mixin theme_colors($theme) {
+    @if $theme == 'light' {
+        background-color: navy;
+    } @else {
+        break-inside: auto;
+    }
+}
+
+
+$sizes: 30 , 20 , 10 ;
+
+@function summation($base){
+    $sum : 0;
+
+
+    @each $s in $base {
+        $sum: $sum + $s;
+    }
+    
+
+}
