@@ -1,3 +1,50 @@
+header {
+  background-color: aqua;
+  text-align: center;
+  padding: 50px;
+}
+
+main {
+  background-color: rgba(0, 149, 255, 0.8);
+  text-align: center;
+  padding: 150px;
+}
+main p {
+  border-radius: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgba(167, 102, 165, 0.8);
+  margin-left: 50px;
+  border: solid;
+}
+main button {
+  background-color: orange;
+  padding: 20px;
+  border-radius: 30px;
+}
+main button:hover {
+  transform: translate3d(30px, 30px, 30px) scale(1.05);
+  background: coral;
+  z-index: 1;
+}
+main button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: #d65353;
+  text-align: center;
+  padding: 50px;
+}
+footer p {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: rgba(167, 102, 165, 0.8);
+  margin-left: 50px;
+  border: solid;
+}
+
 body {
   background: #f4f4f4;
   font-family: Arial, sans-serif;
